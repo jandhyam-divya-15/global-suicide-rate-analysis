@@ -1,0 +1,40 @@
+# Global Suicide Rate Analysis Report
+
+## Objective
+
+The objective of this project is to analyze global suicide trends using demographic and socio-economic data from different countries between 1985 and 2016.
+
+## Dataset
+
+The dataset contains information about suicide counts, population, age groups, gender, GDP per capita, and country-wise statistics collected over multiple years.
+
+## Tools Used
+
+* Python
+* Pandas
+* Matplotlib
+
+## Analysis Performed
+
+1. Year-wise suicide trend analysis.
+2. Gender-wise suicide comparison.
+3. Age-group analysis.
+4. Top 10 countries with the highest suicide counts.
+
+## Key Findings
+
+* Suicide counts showed significant variation across different years.
+* Male suicide counts were generally higher than female suicide counts.
+* Certain age groups contributed more to total suicide cases.
+* A small number of countries accounted for a large proportion of reported suicides.
+
+## Visualizations Generated
+
+* Yearly Trend Analysis
+* Gender Analysis
+* Age Group Analysis
+* Top Countries Analysis
+
+## Conclusion
+
+This project demonstrates how data analysis techniques can be used to identify patterns and trends in global suicide statistics. Using Python, Pandas, and Matplotlib, meaningful insights were extracted through data visualization and exploratory data analysis.
